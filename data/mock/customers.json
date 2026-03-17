@@ -1,0 +1,67 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Ana Souza",
+      "account": {
+        "number": "0001-9",
+        "agency": "0001",
+        "balance": 12500.75,
+        "limit": 3000.0
+      },
+      "card": {
+        "number": "**** **** **** 1010",
+        "limit": 15000.0
+      },
+      "features": [
+        {
+          "icon": "https://dio.me/feature-invest.png",
+          "description": "Invista com acompanhamento digital."
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": 2,
+      "name": "Bruno Lima",
+      "account": {
+        "number": "0002-7",
+        "agency": "0001",
+        "balance": 3650.2,
+        "limit": 1800.0
+      },
+      "card": {
+        "number": "**** **** **** 2020",
+        "limit": 6000.0
+      },
+      "features": [
+        {
+          "icon": "https://dio.me/feature-credit.png",
+          "description": "Organize gastos e acompanhe seu cartão."
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": 3,
+      "name": "Carla Mendes",
+      "account": {
+        "number": "0003-5",
+        "agency": "0002",
+        "balance": 540.89,
+        "limit": 900.0
+      },
+      "card": {
+        "number": "**** **** **** 3030",
+        "limit": 2500.0
+      },
+      "features": [
+        {
+          "icon": "https://dio.me/feature-savings.png",
+          "description": "Dicas práticas para montar sua reserva."
+        }
+      ],
+      "news": []
+    }
+  ]
+}
