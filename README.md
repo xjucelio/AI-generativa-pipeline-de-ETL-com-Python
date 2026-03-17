@@ -1,4 +1,4 @@
-# Explorando IA Generativa em um Pipeline de ETL com Python
+# Explorando IA Generativa em um Pipeline de ETL com Python (Criado com aux de AI)
 
 Projeto completo em Python que reproduz a proposta do laboratório da DIO: extrair IDs de clientes, consultar dados detalhados, enriquecer os registros com IA generativa e carregar o resultado final em arquivos locais ou de volta para uma API.
 
